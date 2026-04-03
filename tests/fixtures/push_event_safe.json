@@ -1,0 +1,8 @@
+{
+  "ref": "refs/heads/main",
+  "pusher": { "name": "alice" },
+  "repository": {
+    "full_name": "my-org/my-repo",
+    "pushed_at": 1705312800
+  }
+}

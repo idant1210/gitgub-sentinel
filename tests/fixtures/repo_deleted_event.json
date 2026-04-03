@@ -1,0 +1,5 @@
+{
+  "action": "deleted",
+  "repository": { "full_name": "my-org/temp-repo" },
+  "sender": { "login": "charlie" }
+}

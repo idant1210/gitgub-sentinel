@@ -1,0 +1,5 @@
+{
+  "action": "created",
+  "repository": { "full_name": "my-org/temp-repo" },
+  "sender": { "login": "charlie" }
+}

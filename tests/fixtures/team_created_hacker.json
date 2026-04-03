@@ -1,0 +1,5 @@
+{
+  "action": "created",
+  "team": { "id": 9999, "name": "hacker-squad" },
+  "sender": { "login": "bob" }
+}

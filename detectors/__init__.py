@@ -1,0 +1,3 @@
+from detectors.push_time_detector import PushTimeDetector
+from detectors.team_name_detector import TeamNameDetector
+from detectors.repo_lifecycle_detector import RepoLifecycleDetector
